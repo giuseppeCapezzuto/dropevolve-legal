@@ -1,7 +1,7 @@
 # Privacy Policy — Drop & Merge
 
 **Effective date:** 2026-09-06
-**Last updated:** 2026-11-28
+**Last updated:** 2026-11-29
 
 Drop & Merge, formerly Drop & Evolve ("the app", "the game"), is developed by **GC Apps** ("we", "us").
 
@@ -105,6 +105,7 @@ The totals cover these thirty-three events, and nothing else:
 | `screen_opened` | Which screen was opened: the farm, the shop, settings, quests, the album or the league |
 | `session_end` | That the game went to the background, and how many seconds it had been open since it was last opened or brought back |
 | `review_asked` | That Google Play was asked to show its rating window (Google does not tell us whether it was shown or what you answered) |
+| `feedback_shown` | That the in-game feedback question was shown, and whether after a level, the Daily Jar or Endless (never what you wrote) |
 | `league_invited` | That the one-time invitation to the weekly league was shown, and whether after a level or after Endless runs |
 | `league_joined` | That the weekly league was joined, and whether from the invitation or the League button |
 | `league_left` | That the weekly league was left |
