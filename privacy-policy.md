@@ -108,7 +108,8 @@ The totals cover these thirty-three events, and nothing else:
 | `feedback_shown` | That the in-game feedback question was shown, and whether after a level, the Daily Jar or Endless (never what you wrote) |
 | `league_invited` | That the one-time invitation to the weekly league was shown, and whether after a level or after Endless runs |
 | `league_joined` | That the weekly league was joined, and whether from the invitation or the League button |
-| `league_left` | That the weekly league was left |
+| `league_left` | That the weekly league was left, and whether from Settings or the league page |
+| `league_action` | Which part of the weekly league was used: a tab opened, the Endless ranking opened, a name changed, a lost record retried, a week's prize claimed, or a level started from the league |
 | `league_week` | That a league week ended for the player, the league tier now held, and whether it went up, stayed or went down |
 | `world_record` | That a new world record was set, and whether in a level or in Endless |
 
