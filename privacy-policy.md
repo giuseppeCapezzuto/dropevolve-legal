@@ -1,7 +1,7 @@
 # Privacy Policy — Drop & Merge
 
 **Effective date:** 2026-09-06
-**Last updated:** 2026-11-29
+**Last updated:** 2026-12-02
 
 Drop & Merge, formerly Drop & Evolve ("the app", "the game"), is developed by **GC Apps** ("we", "us").
 
@@ -15,8 +15,8 @@ It is written to be read, not to be survived.
 ## The short version
 
 - The app has **no accounts of its own and no real-money purchases.** We never
-  ask for your name, email address, phone number, contacts, photos or precise
-  location.
+  ask for your name, phone number, contacts, photos or precise location.
+  You may voluntarily leave an email address when contacting us for a reply.
 - **Your progress is backed up to your own Google account, never to us.** If
   you use Google Play Games, your collection, coins and levels are saved there,
   so a new phone or a reinstall picks them up. Android's own backup may keep a
@@ -27,10 +27,10 @@ It is written to be read, not to be survived.
   phone. In the EEA, the UK and Switzerland they are off until you say yes; on
   a new install elsewhere they start on. Either way, one switch in Settings
   turns them off.
-- **Ideas you choose to send us.** Once, the game may ask what you would like
-  added or improved. Only if you write an answer and tap Send, the text reaches
-  us with your language, the app version and how far you have played. Nothing
-  that identifies you is attached, and the question can be skipped.
+- **Messages you choose to send us.** Contact us from Settings, or answer the
+  optional feedback question. Your message reaches our private inbox with the
+  game's language, app version and progress. An email address is optional and
+  used only to answer you. Messages in this inbox are deleted after 180 days.
 - **The weekly league and world records are off until you join.** If you tap
   Join, our server keeps a nickname picked from the game's list, an animal, and
   your level and Endless results, under a random code made on your phone. Other
@@ -213,27 +213,42 @@ Google account**, so your progress survives a new phone or a reinstall:
   save file (and only the save file) to your Google account and restores it when
   you reinstall. This follows your phone's backup setting, not ours.
 
-### 5. Ideas you send us — only if you write one
+### 5. Messages and ideas you choose to send us
 
-After you have played a while, the game may ask once what you would like us to
-add or improve, with two boosters as a thank-you. Answering is optional: "Not
-now" and the back button skip it.
+You can write to us through **Settings → Contact us** at any time. After you
+have played a while, the game may also ask once what you would like added or
+improved, with two boosters as a thank-you. Both are optional; Cancel, "Not
+now" or the back button lets you leave without sending anything.
 
-If you write an answer and tap **Send**, the app sends us:
+Only when you tap **Send**, the app sends:
 
-- the text you wrote (at most 500 characters)
-- the game's language, the app version, the furthest level you have cleared,
-  and whether you had just finished a level or an Endless game
+- your message, at most 500 characters
+- an email address, at most 254 characters, **only if you choose to provide one**
+- the game's language, app version, furthest cleared level, and whether the
+  message came from Settings or the feedback question after a run
+- a random code made for this message only, so a connection retry does not
+  deliver it twice; it is not a player, account or device identifier
 
-It is sent through Google Forms and stored in a Google Sheet that only we can
-open. No advertising ID, app instance ID, Play Games ID or other identifier is
-attached, so we cannot link an answer to you or your phone. **Please do not
-write your name, email address or other personal details in it.** If you do,
-we delete them when we read the answer.
+The server records when the message arrived. Messages and optional email
+addresses are stored in our private Cloudflare inbox, separately from anonymous
+stats and league data. No advertising ID, Play Games ID or device identifier is
+attached. An email is used only to reply to your message, never for marketing.
+Leave it blank if you do not want a reply, and avoid other personal details.
+
+If you are offline, the message waits in a local outbox and is retried on your
+next visit or submission. Successful delivery removes it from that outbox.
+The server automatically deletes inbox messages and their email addresses after
+180 days. To request earlier deletion, email **gcapplicationdev@gmail.com** with
+the address you supplied or enough of the message to identify it.
+
+Older app versions still send the one-time feedback answer through Google
+Forms to our private Google Sheet, without a reply-email field. If someone
+writes personal details in those older answers, we delete them when reading.
 
 ### 6. What we never collect
 
-No name, email address, phone number, postal address, contacts, calendar,
+Apart from an email you voluntarily supply in the contact/feedback form, no
+name, email address, phone number, postal address, contacts, calendar,
 photos, camera, microphone, files, precise or GPS location, health data,
 payment information, or anything else you type. The app has no chat, no
 messages between players and no in-app purchases; the league's only social
@@ -272,16 +287,18 @@ with your consent, given through the in-app question or the Settings switch,
 because reading information from your device needs it there. Saving
 your progress to Google Play Games is processed to provide the cloud save you
 use by signing in (Art. 6(1)(b)); you can stop it by signing out of Play Games.
-An idea you send us is processed on the basis of your consent (Art. 6(1)(a)),
-given by writing it and tapping Send. The league is processed on the basis of
-your consent (Art. 6(1)(a)), given by tapping Join after reading what other
+A message and any reply email you send us are processed on the basis of your
+consent (Art. 6(1)(a)), given by filling the optional form and tapping Send.
+The league is processed on the basis of your consent (Art. 6(1)(a)), given
+by tapping Join after reading what other
 players will see; leaving withdraws it and deletes the data.
 
 **Your rights.** You have the right to request access to, correction of,
 erasure of, or restriction of processing of your personal data; to object to
-processing; and to data portability. Because the app holds no account of its
-own and we receive no identifier that points to you as a person, we will usually need the advertising
-ID from your device to act on a request about ads data. The gameplay stats
+processing; and to data portability. For a request about ads data, we will
+usually need the advertising ID from your device. For a contact message,
+provide the reply email you supplied or enough of the message to identify it.
+The gameplay stats
 hold nothing that can be linked to you, so there is nothing in them to access
 or erase for one person. League data is erased by leaving the league in the
 game; for any other request about it, tell us your nickname and its 4-digit
@@ -331,12 +348,13 @@ your data deleted:
 and its copies in your Google account in step 2.
 Gameplay stats are anonymous totals, deleted automatically after 24 months.
 League data is deleted when you leave the league, or after a year with no
-results.
+results. Messages and optional reply addresses in the Worker inbox are deleted
+after 180 days, or earlier on an identifiable deletion request.
 Older versions of the app sent analytics to Google Firebase if you had opted
 in; that data is held by Google and deleted at the end of its retention window.
 Advertising data is held by Google, not by us, and is kept under Google's own
-retention policy (https://policies.google.com/technologies/retention). We keep
-nothing else.
+retention policy (https://policies.google.com/technologies/retention). If we reply
+by email, that correspondence is handled by the email providers involved.
 
 ---
 
@@ -344,12 +362,12 @@ nothing else.
 
 | Processor | Purpose | Their policy |
 |---|---|---|
-| Cloudflare | Hosting our server that receives the anonymous gameplay stats and runs the league and world records | https://www.cloudflare.com/privacypolicy/ |
+| Cloudflare | Hosting our anonymous stats, league/world records, and private feedback inbox | https://www.cloudflare.com/privacypolicy/ |
 | Google AdMob | Serving rewarded video and banner ads | https://policies.google.com/technologies/ads |
 | Google Play | App distribution | https://policies.google.com/privacy |
 | Google Play Games services | Sign-in and saving your progress, only if you use Play Games | https://policies.google.com/privacy |
 | Android backup (Google) | Backing up the save file, only if backup is on for your phone | https://policies.google.com/privacy |
-| Google Forms and Sheets | Receiving and storing an idea you send us, only if you send one | https://policies.google.com/privacy |
+| Google Forms and Sheets | Receiving and storing voluntary ideas from older app versions | https://policies.google.com/privacy |
 
 Data processed by these services may be transferred outside the European
 Economic Area. Google and Cloudflare rely on the EU Standard Contractual
