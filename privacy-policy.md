@@ -77,7 +77,7 @@ The totals cover these thirty-seven events, and nothing else:
 
 | Event | What it records |
 |---|---|
-| `level_start` | Which level was started, and which try at it this is |
+| `level_start` | Which level was started, and which try at it this is. In this and the three level events below, level 0 means the Daily Jar |
 | `level_complete` | Which level was completed, the star rating, how many of its drops were used, and how many seconds were played |
 | `level_fail` | Which level was failed, the star rating, how many of its drops were used, whether it ended on the drop limit, a full jar or the clock, and how many seconds were played |
 | `level_quit` | Which level was left or restarted before it ended, how many of its drops were used, and how many seconds were played |
