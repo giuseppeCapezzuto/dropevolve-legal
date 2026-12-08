@@ -1,7 +1,7 @@
 # Privacy Policy — Drop & Merge
 
 **Effective date:** 2026-09-06
-**Last updated:** 2026-12-04
+**Last updated:** 2026-12-08
 
 Drop & Merge, formerly Drop & Evolve ("the app", "the game"), is developed by **GC Apps** ("we", "us").
 
@@ -73,7 +73,7 @@ one that governs ads, which looks at your IP address to see whether EU-style
 rules apply) and your phone's region setting. If either points to Europe,
 Europe's rules apply. Nothing about this decision is sent to us.
 
-The totals cover these thirty-three events, and nothing else:
+The totals cover these thirty-seven events, and nothing else:
 
 | Event | What it records |
 |---|---|
@@ -93,6 +93,7 @@ The totals cover these thirty-three events, and nothing else:
 | `booster_used` | Which booster was used, and whether in a level or Endless |
 | `notification_opened` | That a game notification was tapped, and which kind (farm, streak or comeback) |
 | `day_active` | That the game was opened on a given day, at most once a day, how many days have passed since it was first opened on this device, and how many days in a row farm orders have been delivered, whether the music and sound settings are on or off, and whether you are in the Weekly League |
+| `farm_visit` | That the farm was opened on a given day, at most once a day, and how many days have passed since the game was first opened on this device |
 | `quest_claimed` | That farm quest rewards were collected, which kind (quest, streak gift or Daily Jar) and how many |
 | `farm_build` | Which farm building was restored or upgraded, and to which stage |
 | `farm_pet` | That a farm animal was petted, which kind of animal, and how many in-game coins it gave |
