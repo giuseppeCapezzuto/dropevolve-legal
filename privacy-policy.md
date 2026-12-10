@@ -107,7 +107,7 @@ The totals cover these thirty-seven events, and nothing else:
 | `session_end` | That the game went to the background, how many seconds it had been open since it was last opened or brought back, which part of the game it was in, whether a level or Endless run was still going, and the average frame rate during play in broad groups |
 | `screen_time` | Sent with `session_end`: how many of those seconds were spent in each part of the game (levels, the Daily Jar, Endless, the farm, the map, or elsewhere) |
 | `review_asked` | That Google Play was asked to show its rating window (Google does not tell us whether it was shown or what you answered) |
-| `feedback_shown` | That the contact form was opened, and whether from Settings or the what's-new card (never what you wrote) |
+| `feedback_shown` | That the contact form or the in-game feedback question was opened, and from where: Settings, the what's-new card, or (in older versions) after a level, the Daily Jar or Endless (never what you wrote) |
 | `league_invited` | That the one-time invitation to the weekly league was shown, and whether after a level or after Endless runs |
 | `league_joined` | That the weekly league was joined, and whether from the invitation or the League button |
 | `league_left` | That the weekly league was left, and whether from Settings or the league page |
