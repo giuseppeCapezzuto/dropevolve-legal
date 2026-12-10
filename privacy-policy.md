@@ -121,6 +121,7 @@ The totals cover these thirty-seven events, and nothing else:
 | `quest_earned` | That a farm quest reward was earned when a run ended, and which kind |
 | `farm_tour` | Whether the farm's first-visit tour was finished or skipped |
 | `level_card` | Whether a level's start card was closed by playing the level or by going back |
+| `install_source` | Once per install: which of our own links you came from to Google Play (for example a post on a forum, read from the link's label such as `reddit` / `cozygames`, or `google-play` / `organic` for a search in the store) and the day the install began. Android's install-referrer service gives the app only that label; it is never linked to you or your device |
 
 These totals contain only numbers and short internal labels. They contain no
 personal information and nothing you have typed.
@@ -275,6 +276,7 @@ feature is the nicknames and results described in section 2.
 | `POST_NOTIFICATIONS`, `RECEIVE_BOOT_COMPLETED` | Reminders that your farm is full or your streak is about to end. They are scheduled on your phone, restored if it restarts, send nothing to us, and can be turned off in Settings |
 | `AD_ID` | Required by Google AdMob to serve ads |
 | `ACCESS_ADSERVICES_TOPICS`, `ACCESS_ADSERVICES_AD_ID`, `ACCESS_ADSERVICES_ATTRIBUTION` | Added by the Google Mobile Ads SDK for Android's Privacy Sandbox |
+| `BIND_GET_INSTALL_REFERRER_SERVICE` | To read, once, which of our links led to the install (the `install_source` total above). Sent only when gameplay stats are on |
 | `READ_BASIC_PHONE_STATE`, `WAKE_LOCK`, `FOREGROUND_SERVICE` | Added automatically by Google Play services and the ads SDK |
 
 The last two rows are declared by Google's own libraries rather than by us. We

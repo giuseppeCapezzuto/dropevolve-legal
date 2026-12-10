@@ -276,6 +276,10 @@ Europe's rules apply. Nothing about this decision is sent to us.</p>
 <td><code>level_card</code></td>
 <td>Whether a level's start card was closed by playing the level or by going back</td>
 </tr>
+<tr>
+<td><code>install_source</code></td>
+<td>Once per install: which of our own links you came from to Google Play (for example a post on a forum, read from the link's label such as <code>reddit</code> / <code>cozygames</code>, or <code>google-play</code> / <code>organic</code> for a search in the store) and the day the install began. Android's install-referrer service gives the app only that label; it is never linked to you or your device</td>
+</tr>
 </tbody>
 </table>
 <p>These totals contain only numbers and short internal labels. They contain no
@@ -425,6 +429,10 @@ feature is the nicknames and results described in section 2.</p>
 <tr>
 <td><code>ACCESS_ADSERVICES_TOPICS</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code></td>
 <td>Added by the Google Mobile Ads SDK for Android's Privacy Sandbox</td>
+</tr>
+<tr>
+<td><code>BIND_GET_INSTALL_REFERRER_SERVICE</code></td>
+<td>To read, once, which of our links led to the install (the <code>install_source</code> total above). Sent only when gameplay stats are on</td>
 </tr>
 <tr>
 <td><code>READ_BASIC_PHONE_STATE</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code></td>
