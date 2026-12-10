@@ -106,15 +106,15 @@ Europe's rules apply. Nothing about this decision is sent to us.</p>
 </tr>
 <tr>
 <td><code>level_complete</code></td>
-<td>Which level was completed, the star rating, how many of its drops were used, and how many seconds were played</td>
+<td>Which level was completed, the star rating, which try at it this was, how many of its drops were used, and how many seconds were played</td>
 </tr>
 <tr>
 <td><code>level_fail</code></td>
-<td>Which level was failed, the star rating, how many of its drops were used, whether it ended on the drop limit, a full jar or the clock, and how many seconds were played</td>
+<td>Which level was failed, the star rating, which try at it this was, how many of its drops were used, whether it ended on the drop limit, a full jar or the clock, and how many seconds were played</td>
 </tr>
 <tr>
 <td><code>level_quit</code></td>
-<td>Which level was left or restarted before it ended, how many of its drops were used, and how many seconds were played</td>
+<td>Which level was left or restarted before it ended, which try at it this was, how many of its drops were used, and how many seconds were played</td>
 </tr>
 <tr>
 <td><code>creature_discovered</code></td>
@@ -126,7 +126,7 @@ Europe's rules apply. Nothing about this decision is sent to us.</p>
 </tr>
 <tr>
 <td><code>endless_game_over</code></td>
-<td>The run's score, your best score, and how many seconds were played</td>
+<td>The run's score, your best score, the highest creature tier the run reached, and how many seconds were played</td>
 </tr>
 <tr>
 <td><code>endless_quit</code></td>
@@ -162,7 +162,7 @@ Europe's rules apply. Nothing about this decision is sent to us.</p>
 </tr>
 <tr>
 <td><code>day_active</code></td>
-<td>That the game was opened on a given day, at most once a day, how many days have passed since it was first opened on this device, and how many days in a row farm orders have been delivered, whether the music and sound settings are on or off, and whether you are in the Weekly League</td>
+<td>That the game was opened on a given day, at most once a day, how many days have passed since it was first opened on this device, and how many days in a row farm orders have been delivered, whether the music and sound settings are on or off, whether you are in the Weekly League, how far you have got (the highest level won, in groups of five, and the highest creature tier found), which jar and background are equipped, whether game notifications can reach you, and the phone's memory size in broad groups (such as 4 GB or 8 GB)</td>
 </tr>
 <tr>
 <td><code>farm_visit</code></td>
@@ -206,11 +206,11 @@ Europe's rules apply. Nothing about this decision is sent to us.</p>
 </tr>
 <tr>
 <td><code>screen_opened</code></td>
-<td>Which screen was opened: the farm, the shop, settings, quests, the album or the league</td>
+<td>Which screen was opened: the farm, the shop, settings, quests, the album, the league, the creature chain, the farm's decorations or stock, the language choice or the what's-new card, and for quests whether you opened it or it opened by itself</td>
 </tr>
 <tr>
 <td><code>session_end</code></td>
-<td>That the game went to the background, and how many seconds it had been open since it was last opened or brought back</td>
+<td>That the game went to the background, how many seconds it had been open since it was last opened or brought back, which part of the game it was in, whether a level or Endless run was still going, and the average frame rate during play in broad groups</td>
 </tr>
 <tr>
 <td><code>screen_time</code></td>
@@ -222,7 +222,7 @@ Europe's rules apply. Nothing about this decision is sent to us.</p>
 </tr>
 <tr>
 <td><code>feedback_shown</code></td>
-<td>That the in-game feedback question was shown, and whether after a level, the Daily Jar or Endless (never what you wrote)</td>
+<td>That the contact form was opened, and whether from Settings or the what's-new card (never what you wrote)</td>
 </tr>
 <tr>
 <td><code>league_invited</code></td>
@@ -247,6 +247,34 @@ Europe's rules apply. Nothing about this decision is sent to us.</p>
 <tr>
 <td><code>world_record</code></td>
 <td>That a new world record was set, and whether in a level or in Endless</td>
+</tr>
+<tr>
+<td><code>onboarding</code></td>
+<td>On a new install only, each first step reached once: the launch screen finished, the map shown, a level card opened, the first drop, the first merge, the first level won and the farm opened</td>
+</tr>
+<tr>
+<td><code>offer_seen</code></td>
+<td>That an offer was shown on screen (a free booster, double coins, a rescue or a streak restore), and whether it was for a rewarded ad or in-game coins</td>
+</tr>
+<tr>
+<td><code>shortfall</code></td>
+<td>That something could not be afforded with in-game coins or materials: whether in the shop, a farm building or a decoration, and which item or what was missing</td>
+</tr>
+<tr>
+<td><code>notify_permission</code></td>
+<td>Whether Android's permission for game notifications was granted or refused</td>
+</tr>
+<tr>
+<td><code>quest_earned</code></td>
+<td>That a farm quest reward was earned when a run ended, and which kind</td>
+</tr>
+<tr>
+<td><code>farm_tour</code></td>
+<td>Whether the farm's first-visit tour was finished or skipped</td>
+</tr>
+<tr>
+<td><code>level_card</code></td>
+<td>Whether a level's start card was closed by playing the level or by going back</td>
 </tr>
 </tbody>
 </table>

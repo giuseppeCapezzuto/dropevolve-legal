@@ -78,12 +78,12 @@ The totals cover these thirty-seven events, and nothing else:
 | Event | What it records |
 |---|---|
 | `level_start` | Which level was started, and which try at it this is. In this and the three level events below, level 0 means the Daily Jar |
-| `level_complete` | Which level was completed, the star rating, how many of its drops were used, and how many seconds were played |
-| `level_fail` | Which level was failed, the star rating, how many of its drops were used, whether it ended on the drop limit, a full jar or the clock, and how many seconds were played |
-| `level_quit` | Which level was left or restarted before it ended, how many of its drops were used, and how many seconds were played |
+| `level_complete` | Which level was completed, the star rating, which try at it this was, how many of its drops were used, and how many seconds were played |
+| `level_fail` | Which level was failed, the star rating, which try at it this was, how many of its drops were used, whether it ended on the drop limit, a full jar or the clock, and how many seconds were played |
+| `level_quit` | Which level was left or restarted before it ended, which try at it this was, how many of its drops were used, and how many seconds were played |
 | `creature_discovered` | Which creature tier and variant was discovered |
 | `endless_start` | That an Endless run was started or continued, and which of the two |
-| `endless_game_over` | The run's score, your best score, and how many seconds were played |
+| `endless_game_over` | The run's score, your best score, the highest creature tier the run reached, and how many seconds were played |
 | `endless_quit` | That an Endless run was put away to continue later, and how many seconds were played |
 | `rewarded_shown` | That a rewarded ad was displayed, and which reward |
 | `rewarded_completed` | That a rewarded ad was watched to the end, and for a free booster which one was picked |
@@ -92,7 +92,7 @@ The totals cover these thirty-seven events, and nothing else:
 | `shop_purchase` | Which item was bought in the in-game shop, and its price in in-game coins (never real money) |
 | `booster_used` | Which booster was used, and whether in a level or Endless |
 | `notification_opened` | That a game notification was tapped, and which kind (farm, streak or comeback) |
-| `day_active` | That the game was opened on a given day, at most once a day, how many days have passed since it was first opened on this device, and how many days in a row farm orders have been delivered, whether the music and sound settings are on or off, and whether you are in the Weekly League |
+| `day_active` | That the game was opened on a given day, at most once a day, how many days have passed since it was first opened on this device, and how many days in a row farm orders have been delivered, whether the music and sound settings are on or off, whether you are in the Weekly League, how far you have got (the highest level won, in groups of five, and the highest creature tier found), which jar and background are equipped, whether game notifications can reach you, and the phone's memory size in broad groups (such as 4 GB or 8 GB) |
 | `farm_visit` | That the farm was opened on a given day, at most once a day, and how many days have passed since the game was first opened on this device |
 | `quest_claimed` | That farm quest rewards were collected, which kind (quest, streak gift or Daily Jar) and how many |
 | `farm_build` | Which farm building was restored or upgraded, and to which stage |
@@ -103,17 +103,24 @@ The totals cover these thirty-seven events, and nothing else:
 | `decor_placed` | Which farm decoration was placed, and on which spot of the farm |
 | `coins_earned` | How many in-game coins were earned (never real money), and from what: a level, Endless, a discovery, a rewarded ad, a reward claimed, the farm, petting, the farm tour or a league prize |
 | `coins_spent` | How many in-game coins were spent (never real money), and on what: the shop, a rescue, a farm building or restoring a streak |
-| `screen_opened` | Which screen was opened: the farm, the shop, settings, quests, the album or the league |
-| `session_end` | That the game went to the background, and how many seconds it had been open since it was last opened or brought back |
+| `screen_opened` | Which screen was opened: the farm, the shop, settings, quests, the album, the league, the creature chain, the farm's decorations or stock, the language choice or the what's-new card, and for quests whether you opened it or it opened by itself |
+| `session_end` | That the game went to the background, how many seconds it had been open since it was last opened or brought back, which part of the game it was in, whether a level or Endless run was still going, and the average frame rate during play in broad groups |
 | `screen_time` | Sent with `session_end`: how many of those seconds were spent in each part of the game (levels, the Daily Jar, Endless, the farm, the map, or elsewhere) |
 | `review_asked` | That Google Play was asked to show its rating window (Google does not tell us whether it was shown or what you answered) |
-| `feedback_shown` | That the in-game feedback question was shown, and whether after a level, the Daily Jar or Endless (never what you wrote) |
+| `feedback_shown` | That the contact form was opened, and whether from Settings or the what's-new card (never what you wrote) |
 | `league_invited` | That the one-time invitation to the weekly league was shown, and whether after a level or after Endless runs |
 | `league_joined` | That the weekly league was joined, and whether from the invitation or the League button |
 | `league_left` | That the weekly league was left, and whether from Settings or the league page |
 | `league_action` | Which part of the weekly league was used: a tab opened, the Endless ranking opened, a name changed, a lost record retried, a week's prize claimed, or a level started from the league |
 | `league_week` | That a league week ended for the player, the league tier now held, and whether it went up, stayed or went down |
 | `world_record` | That a new world record was set, and whether in a level or in Endless |
+| `onboarding` | On a new install only, each first step reached once: the launch screen finished, the map shown, a level card opened, the first drop, the first merge, the first level won and the farm opened |
+| `offer_seen` | That an offer was shown on screen (a free booster, double coins, a rescue or a streak restore), and whether it was for a rewarded ad or in-game coins |
+| `shortfall` | That something could not be afforded with in-game coins or materials: whether in the shop, a farm building or a decoration, and which item or what was missing |
+| `notify_permission` | Whether Android's permission for game notifications was granted or refused |
+| `quest_earned` | That a farm quest reward was earned when a run ended, and which kind |
+| `farm_tour` | Whether the farm's first-visit tour was finished or skipped |
+| `level_card` | Whether a level's start card was closed by playing the level or by going back |
 
 These totals contain only numbers and short internal labels. They contain no
 personal information and nothing you have typed.
