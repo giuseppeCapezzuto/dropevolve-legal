@@ -78,9 +78,9 @@ The totals cover these thirty-seven events, and nothing else:
 | Event | What it records |
 |---|---|
 | `level_start` | Which level was started, and which try at it this is. In this and the three level events below, level 0 means the Daily Jar |
-| `level_complete` | Which level was completed, the star rating, which try at it this was, how many of its drops were used, and how many seconds were played |
-| `level_fail` | Which level was failed, the star rating, which try at it this was, how many of its drops were used, whether it ended on the drop limit, a full jar or the clock, and how many seconds were played |
-| `level_quit` | Which level was left or restarted before it ended, which try at it this was, how many of its drops were used, and how many seconds were played |
+| `level_complete` | Which level was completed, the star rating, which try at it this was, how many of its drops were used, how many seconds were played, and how often play stuttered during the try (in broad groups of short pauses per minute) |
+| `level_fail` | Which level was failed, the star rating, which try at it this was, how many of its drops were used, whether it ended on the drop limit, a full jar or the clock, how many seconds were played, and how often play stuttered during the try (in broad groups of short pauses per minute) |
+| `level_quit` | Which level was left or restarted before it ended, which try at it this was, how many of its drops were used, how many seconds were played, and how often play stuttered during the try (in broad groups of short pauses per minute) |
 | `creature_discovered` | Which creature tier and variant was discovered |
 | `endless_start` | That an Endless run was started or continued, and which of the two |
 | `endless_game_over` | The run's score, your best score, the highest creature tier the run reached, and how many seconds were played |
