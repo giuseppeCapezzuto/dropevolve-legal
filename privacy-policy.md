@@ -1,7 +1,7 @@
 # Privacy Policy — Drop & Merge
 
 **Effective date:** 2026-09-06
-**Last updated:** 2026-12-08
+**Last updated:** 2026-12-13
 
 Drop & Merge, formerly Drop & Evolve ("the app", "the game"), is developed by **GC Apps** ("we", "us").
 
@@ -121,7 +121,7 @@ The totals cover these thirty-seven events, and nothing else:
 | `quest_earned` | That a farm quest reward was earned when a run ended, and which kind |
 | `farm_tour` | Whether the farm's first-visit tour was finished or skipped |
 | `level_card` | Whether a level's start card was closed by playing the level or by going back |
-| `install_source` | Once per install: which of our own links you came from to Google Play (for example a post on a forum, read from the link's label such as `reddit` / `cozygames`, or `google-play` / `organic` for a search in the store) and the day the install began. Android's install-referrer service gives the app only that label; it is never linked to you or your device |
+| `install_source` | Once per install: which of our own links you came from to Google Play (for example a post on a forum, read from the link's label such as `reddit` / `cozygames`, or `google-play` / `organic` for a search in the store), the day the install began, and whether your progress came back from your Google Play Games cloud save (so that a reinstall is not counted as a new player). Android's install-referrer service gives the app only that label; it is never linked to you or your device |
 
 These totals contain only numbers and short internal labels. They contain no
 personal information and nothing you have typed.
