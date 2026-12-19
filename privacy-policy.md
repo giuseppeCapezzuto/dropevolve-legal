@@ -1,14 +1,14 @@
 # Privacy Policy — Drop & Merge
 
 **Effective date:** 2026-09-06
-**Last updated:** 2026-12-13
+**Last updated:** 2026-12-19
 
 Drop & Merge, formerly Drop & Evolve ("the app", "the game"), is developed by **GC Apps** ("we", "us").
 
 Contact for any privacy question or request: **gcapplicationdev@gmail.com**
 
-This policy explains what the app collects, why, and what you can do about it.
-It is written to be read, not to be survived.
+This policy covers the game and our [Instagram bio link](#instagram-bio-link).
+The link section applies even if you never install the game.
 
 ---
 
@@ -41,6 +41,41 @@ It is written to be read, not to be survived.
   screen.
 
 ---
+
+## Instagram bio link
+
+GC Apps controls the redirect at `dropandmerge.pages.dev`. Cloudflare hosts
+it for us and processes your IP address and web request to deliver and
+secure the redirect. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/)
+for its own network and security processing. Instagram and Google Play
+handle your activity on their services under their own privacy policies.
+
+We rely on our legitimate interests in directing you to the game, securing
+the link and checking how often it is requested (GDPR Article 6(1)(f)).
+We compare the daily total with Instagram's link statistics. Each GET
+request adds one to that day's total, including repeats and automated
+previews. We do not read your browser details or location for this count,
+forward incoming query parameters, add a campaign tag or match a request to
+an install. We store only the UTC date and total.
+
+On 19 December 2026 we switched from country and device totals to one
+total per day. We combined the earlier counts, including previews, and
+removed their breakdowns from the active database. The old redirect sent
+the same Instagram campaign label to Google Play for everyone. Earlier
+labels may still appear in install reports.
+
+Our counter sets no cookies and saves no IP addresses, full browser
+headers, individual timestamps or visitor IDs. We cannot pick out one
+person's requests from the totals. A daily cleanup keeps the current UTC
+date and the preceding 29 dates. Cloudflare's database recovery copies
+can retain deleted totals for up to seven more days on our current plan.
+This schedule applies to the redirect database. The separate in-game
+install reports follow the gameplay stats rules below.
+
+**You can object** to processing based on legitimate interests by writing to
+**gcapplicationdev@gmail.com**. To bypass our redirect entirely, open
+[the game directly on Google Play](https://play.google.com/store/apps/details?id=com.gcapps.dropevolve).
+The game's Settings control in-game stats only.
 
 ## What the app collects
 
@@ -374,7 +409,7 @@ by email, that correspondence is handled by the email providers involved.
 
 | Processor | Purpose | Their policy |
 |---|---|---|
-| Cloudflare | Hosting our anonymous stats, league/world records, and private feedback inbox | https://www.cloudflare.com/privacypolicy/ |
+| Cloudflare | Hosting our Instagram redirect and its counter, anonymous stats, league/world records, and private feedback inbox | https://www.cloudflare.com/privacypolicy/ |
 | Google AdMob | Serving rewarded video and banner ads | https://policies.google.com/technologies/ads |
 | Google Play | App distribution | https://policies.google.com/privacy |
 | Google Play Games services | Sign-in and saving your progress, only if you use Play Games | https://policies.google.com/privacy |
