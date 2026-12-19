@@ -61,14 +61,16 @@ automated checks. Everyone receives the same redirect.
 
 We store only the UTC date and total. Repeat visits count again, and the
 filter can miss bots or exclude real visits. We do not use location,
-fingerprint devices, forward incoming query parameters, add a campaign tag
-or match a request to an install.
+fingerprint devices, forward incoming query parameters or match a request
+to an install. The redirect sends one fixed Instagram campaign label to
+Google Play, the same for everyone, so we can see how many installs came
+from the link as a whole. If gameplay stats are on, the game reports that
+label once as its install source (see below).
 
 On 19 December 2026 we switched from country and device totals to one
 total per day. We combined the earlier counts, including previews, and
-removed their breakdowns from the active database. The old redirect sent
-the same Instagram campaign label to Google Play for everyone. Earlier
-labels may still appear in install reports.
+removed their breakdowns from the active database. Earlier Instagram
+campaign labels may still appear in install reports.
 
 Our counter sets no cookies and saves no IP addresses, full browser
 headers, individual timestamps or visitor IDs. We cannot pick out one
