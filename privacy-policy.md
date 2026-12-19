@@ -52,11 +52,17 @@ handle your activity on their services under their own privacy policies.
 
 We rely on our legitimate interests in directing you to the game, securing
 the link and checking how often it is requested (GDPR Article 6(1)(f)).
-We compare the daily total with Instagram's link statistics. Each GET
-request adds one to that day's total, including repeats and automated
-previews. We do not read your browser details or location for this count,
-forward incoming query parameters, add a campaign tag or match a request to
-an install. We store only the UTC date and total.
+We compare daily requests with Instagram's link statistics. To keep
+automated activity from inflating the count, our redirect checks the
+User-Agent and request-purpose headers already sent with each GET request.
+These can describe your browser or device or indicate a preview. We use
+them only during the request to skip recognized bots, previews and
+automated checks. Everyone receives the same redirect.
+
+We store only the UTC date and total. Repeat visits count again, and the
+filter can miss bots or exclude real visits. We do not use location,
+fingerprint devices, forward incoming query parameters, add a campaign tag
+or match a request to an install.
 
 On 19 December 2026 we switched from country and device totals to one
 total per day. We combined the earlier counts, including previews, and
