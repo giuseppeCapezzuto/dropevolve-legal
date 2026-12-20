@@ -1,7 +1,7 @@
 # Privacy Policy — Drop & Merge
 
 **Effective date:** 2026-09-06
-**Last updated:** 2026-12-19
+**Last updated:** 2026-12-20
 
 Drop & Merge, formerly Drop & Evolve ("the app", "the game"), is developed by **GC Apps** ("we", "us").
 
@@ -116,7 +116,7 @@ one that governs ads, which looks at your IP address to see whether EU-style
 rules apply) and your phone's region setting. If either points to Europe,
 Europe's rules apply. Nothing about this decision is sent to us.
 
-The totals cover these thirty-seven events, and nothing else:
+The totals cover these forty-seven events, and nothing else:
 
 | Event | What it records |
 |---|---|
@@ -161,6 +161,8 @@ The totals cover these thirty-seven events, and nothing else:
 | `offer_seen` | That an offer was shown on screen (a free booster, double coins, a rescue or a streak restore), and whether it was for a rewarded ad or in-game coins |
 | `shortfall` | That something could not be afforded with in-game coins or materials: whether in the shop, a farm building or a decoration, and which item or what was missing |
 | `notify_permission` | Whether Android's permission for game notifications was granted or refused |
+| `notify_ask` | That the game offered to send reminders, whether about the farm or the streak, whether for the first or second time, and whether you chose "Remind me" or "Not now" |
+| `notification_due` | That a game notification planned on your phone reached its time, and which kind |
 | `quest_earned` | That a farm quest reward was earned when a run ended, and which kind |
 | `farm_tour` | Whether the farm's first-visit tour was finished or skipped |
 | `level_card` | Whether a level's start card was closed by playing the level or by going back |
@@ -316,7 +318,7 @@ feature is the nicknames and results described in section 2.
 |---|---|
 | `INTERNET`, `ACCESS_NETWORK_STATE` | To load ads, send anonymous gameplay stats, show world records and, if you joined, take part in the league |
 | `VIBRATE` | Haptic feedback on merges and button presses |
-| `POST_NOTIFICATIONS`, `RECEIVE_BOOT_COMPLETED` | Reminders that your farm is full or your streak is about to end. They are scheduled on your phone, restored if it restarts, send nothing to us, and can be turned off in Settings |
+| `POST_NOTIFICATIONS`, `RECEIVE_BOOT_COMPLETED` | Reminders that your farm is full or your streak is about to end. They are scheduled on your phone, restored if it restarts, and can be turned off in Settings. If gameplay stats are on, the daily totals count reminders that came due or were tapped |
 | `AD_ID` | Required by Google AdMob to serve ads |
 | `ACCESS_ADSERVICES_TOPICS`, `ACCESS_ADSERVICES_AD_ID`, `ACCESS_ADSERVICES_ATTRIBUTION` | Added by the Google Mobile Ads SDK for Android's Privacy Sandbox |
 | `BIND_GET_INSTALL_REFERRER_SERVICE` | To read, once, which of our links led to the install (the `install_source` total above). Sent only when gameplay stats are on |
