@@ -1,7 +1,7 @@
 # Privacy Policy — Drop & Merge
 
 **Effective date:** 2026-09-06
-**Last updated:** 2026-12-20
+**Last updated:** 2026-12-21
 
 Drop & Merge, formerly Drop & Evolve ("the app", "the game"), is developed by **GC Apps** ("we", "us").
 
@@ -151,7 +151,7 @@ The totals cover these forty-seven events, and nothing else:
 | `screen_time` | Sent with `session_end`: how many of those seconds were spent in each part of the game (levels, the Daily Jar, Endless, the farm, the map, or elsewhere) |
 | `review_asked` | That Google Play was asked to show its rating window (Google does not tell us whether it was shown or what you answered) |
 | `feedback_shown` | That the contact form or the in-game feedback question was opened, and from where: Settings, the what's-new card, or (in older versions) after a level, the Daily Jar or Endless (never what you wrote) |
-| `league_invited` | That the one-time invitation to the weekly league was shown, and whether after a level or after Endless runs |
+| `league_invited` | That an invitation to the weekly league was shown, and whether after a level or after Endless runs |
 | `league_joined` | That the weekly league was joined, and whether from the invitation or the League button |
 | `league_left` | That the weekly league was left, and whether from Settings or the league page |
 | `league_action` | Which part of the weekly league was used: a tab opened, the Endless ranking opened, a name changed, a lost record retried, a week's prize claimed, or a level started from the league |
@@ -187,9 +187,10 @@ person or a device.
 Anyone can see the world records: the best result on each level and in
 Endless, with the holder's nickname. Looking at them sends nothing about you.
 
-The league itself is **off until you tap Join**. The game invites you once,
-after you win level 5 or finish your third Endless run; after that you can
-join from the League button on the map.
+The league itself is **off until you tap Join**. The game invites you at
+most twice (after you win level 5 or finish your third Endless run, and once
+more later), and may show a short hint about it at most once a week. It stops
+when you join or leave. You can always join from the League button on the map.
 
 **What joining stores.** Your phone makes a random code and keeps it in the
 save file. Our server never keeps the code itself, only a one-way scrambled
