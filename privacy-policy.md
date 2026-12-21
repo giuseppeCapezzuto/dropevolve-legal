@@ -154,7 +154,7 @@ The totals cover these forty-seven events, and nothing else:
 | `league_invited` | That an invitation to the weekly league was shown, and whether after a level or after Endless runs |
 | `league_joined` | That the weekly league was joined, and whether from the invitation or the League button |
 | `league_left` | That the weekly league was left, and whether from Settings or the league page |
-| `league_action` | Which part of the weekly league was used: a tab opened, the Endless ranking opened, a name changed, a lost record retried, a week's prize claimed, or a level started from the league |
+| `league_action` | Which part of the weekly league was used: a tab opened, the Endless ranking opened, a name changed, a lost record retried, a week's prize or tree harvest claimed, the invitation closed without joining, the hint about missed league points shown or tapped, or a level started from the league |
 | `league_week` | That a league week ended for the player, the league tier now held, and whether it went up, stayed or went down |
 | `world_record` | That a new world record was set, and whether in a level or in Endless |
 | `onboarding` | On a new install only, each first step reached once: the launch screen finished, the map shown, a level card opened, the first drop, the first merge, the first level won and the farm opened |
