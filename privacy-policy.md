@@ -116,7 +116,7 @@ one that governs ads, which looks at your IP address to see whether EU-style
 rules apply) and your phone's region setting. If either points to Europe,
 Europe's rules apply. Nothing about this decision is sent to us.
 
-The totals cover these forty-seven events, and nothing else:
+The totals cover these forty-nine events, and nothing else:
 
 | Event | What it records |
 |---|---|
@@ -124,6 +124,8 @@ The totals cover these forty-seven events, and nothing else:
 | `level_complete` | Which level was completed, the star rating, which try at it this was, how many of its drops were used, how many seconds were played, and how often play stuttered during the try (in broad groups of short pauses per minute) |
 | `level_fail` | Which level was failed, the star rating, which try at it this was, how many of its drops were used, whether it ended on the drop limit, a full jar or the clock, how many seconds were played, and how often play stuttered during the try (in broad groups of short pauses per minute) |
 | `level_quit` | Which level was left or restarted before it ended, which try at it this was, how many of its drops were used, how many seconds were played, and how often play stuttered during the try (in broad groups of short pauses per minute) |
+| `level_reached` | Which Adventure level was started for the first time. The game remembers starts in the local save to avoid counting repeat visits. It skips uncertain starts when updating an older save. |
+| `after_win` | The Adventure level, stars, whether this was a first win or a replay, and counts of results shown, Next, Retry, Map, the next level card opening, Play and Back. After Map or Back we also count the first visit to the Farm, Endless, Daily Jar, a higher level or the same or an earlier level while the game stays open. |
 | `creature_discovered` | Which creature tier and variant was discovered |
 | `endless_start` | That an Endless run was started or continued, and which of the two |
 | `endless_game_over` | The run's score, your best score, the highest creature tier the run reached, and how many seconds were played |
